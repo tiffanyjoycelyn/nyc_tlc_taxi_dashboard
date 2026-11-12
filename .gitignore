@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/secrets.toml
+*.joblib
+*.pkl
+*.db
+*.sqlite3
+data/private/
+*.parquet
+.env
+.DS_Store
